@@ -8,6 +8,7 @@ public class JenKinsPracticeTest {
 	@Test
 	public void jenkinPracticeTest() {
 		Reporter.log("hii jenkins",true);
+		Reporter.log("bye jenkins",true);
 
 	}
 
